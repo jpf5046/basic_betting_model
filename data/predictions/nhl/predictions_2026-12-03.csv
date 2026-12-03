@@ -1,0 +1,13 @@
+status,ml_lean,total_lean,game_id,sport,date,away_team_id,home_team_id,pred_away,pred_home,disp_away,disp_home,pred_total,pred_spread,win_prob,winner_team_id,pred_confidence,method_details
+ok,LEAN,OVER,2026020448,NHL,2026-12-03,nhl-fla,nhl-tor,3.3632,3.0098,4,3,6.373,0.3534,0.56,nhl-fla,MEDIUM,
+ok,TOSS-UP,OVER,2026020449,NHL,2026-12-03,nhl-njd,nhl-ott,3.3092,3.2104,4,3,6.5196,0.0988,0.52,nhl-njd,MEDIUM,
+ok,STRONG,PASS,2026020450,NHL,2026-12-03,nhl-col,nhl-det,3.6784,2.4836,4,2,6.162,1.1948,0.7,nhl-col,MEDIUM,
+ok,STRONG,PASS,2026020451,NHL,2026-12-03,nhl-sjs,nhl-nyr,2.7253,3.3331,3,4,6.0584,-0.6078,0.6,nhl-nyr,MEDIUM,
+ok,LEAN,PASS,2026020452,NHL,2026-12-03,nhl-nyi,nhl-phi,3.1449,2.6513,4,3,5.7962,0.4936,0.59,nhl-nyi,MEDIUM,
+ok,STRONG,PASS,2026020453,NHL,2026-12-03,nhl-cbj,nhl-car,2.0463,3.9361,2,4,5.9825,-1.8898,0.79,nhl-car,MEDIUM,
+ok,STRONG,PASS,2026020454,NHL,2026-12-03,nhl-chi,nhl-nsh,2.7835,3.4744,3,4,6.2579,-0.6909,0.62,nhl-nsh,MEDIUM,
+ok,TOSS-UP,PASS,2026020455,NHL,2026-12-03,nhl-buf,nhl-cgy,3.1048,2.9483,4,3,6.0531,0.1564,0.53,nhl-buf,MEDIUM,
+ok,STRONG,OVER,2026020456,NHL,2026-12-03,nhl-wsh,nhl-edm,3.1785,3.7477,3,4,6.9262,-0.5692,0.6,nhl-edm,MEDIUM,
+ok,STRONG,OVER,2026020457,NHL,2026-12-03,nhl-dal,nhl-sea,3.7662,2.746,4,3,6.5122,1.0202,0.67,nhl-dal,MEDIUM,
+ok,LEAN,OVER,2026020458,NHL,2026-12-03,nhl-uta,nhl-vgk,3.2642,3.5433,3,4,6.8076,-0.2791,0.55,nhl-vgk,MEDIUM,
+ok,STRONG,PASS,2026020459,NHL,2026-12-03,nhl-min,nhl-lak,3.4344,2.6406,4,3,6.0751,0.7938,0.64,nhl-min,MEDIUM,

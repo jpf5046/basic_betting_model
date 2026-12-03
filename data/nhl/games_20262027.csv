@@ -508,9 +508,9 @@ game_id,season,season_type,date,start_time_utc,status,away_team_id,home_team_id,
 2026020442,20262027,regular,2026-12-01,2026-12-02T02:40:00Z,final,nhl-dal,nhl-sea,DAL,SEA,4,2,Climate Pledge Arena,REG,N,1
 2026020443,20262027,regular,2026-12-01,2026-12-02T03:00:00Z,final,nhl-min,nhl-ana,MIN,ANA,5,4,Honda Center,OT,N,1
 2026020444,20262027,regular,2026-12-01,2026-12-02T03:00:00Z,final,nhl-vgk,nhl-lak,VGK,LAK,3,4,Crypto.com Arena,SO,N,1
-2026020445,20262027,regular,2026-12-02,2026-12-03T00:30:00Z,scheduled,nhl-tbl,nhl-mtl,TBL,MTL,,,Centre Bell,,N,1
-2026020446,20262027,regular,2026-12-02,2026-12-03T01:00:00Z,scheduled,nhl-pit,nhl-stl,PIT,STL,,,Enterprise Center,,N,1
-2026020447,20262027,regular,2026-12-02,2026-12-03T02:30:00Z,scheduled,nhl-wpg,nhl-uta,WPG,UTA,,,Delta Center,,N,1
+2026020445,20262027,regular,2026-12-02,2026-12-03T00:30:00Z,final,nhl-tbl,nhl-mtl,TBL,MTL,2,1,Centre Bell,REG,N,1
+2026020446,20262027,regular,2026-12-02,2026-12-03T01:00:00Z,final,nhl-pit,nhl-stl,PIT,STL,3,2,Enterprise Center,REG,N,1
+2026020447,20262027,regular,2026-12-02,2026-12-03T02:30:00Z,final,nhl-wpg,nhl-uta,WPG,UTA,5,6,Delta Center,SO,N,1
 2026020448,20262027,regular,2026-12-03,2026-12-04T00:00:00Z,scheduled,nhl-fla,nhl-tor,FLA,TOR,,,Scotiabank Arena,,N,1
 2026020449,20262027,regular,2026-12-03,2026-12-04T00:00:00Z,scheduled,nhl-njd,nhl-ott,NJD,OTT,,,Canadian Tire Centre,,N,1
 2026020450,20262027,regular,2026-12-03,2026-12-04T00:00:00Z,scheduled,nhl-col,nhl-det,COL,DET,,,Little Caesars Arena,,N,1

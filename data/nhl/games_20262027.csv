@@ -527,18 +527,18 @@ game_id,season,season_type,date,start_time_utc,status,away_team_id,home_team_id,
 2026020461,20262027,regular,2026-12-04,2026-12-05T01:00:00Z,final,nhl-chi,nhl-stl,CHI,STL,0,3,Enterprise Center,REG,N,1
 2026020462,20262027,regular,2026-12-04,2026-12-05T02:00:00Z,final,nhl-buf,nhl-van,BUF,VAN,6,4,Rogers Arena,REG,N,1
 2026020463,20262027,regular,2026-12-04,2026-12-05T03:00:00Z,final,nhl-sea,nhl-ana,SEA,ANA,4,7,Honda Center,REG,N,1
-2026020464,20262027,regular,2026-12-05,2026-12-05T18:00:00Z,live,nhl-det,nhl-bos,DET,BOS,,,TD Garden,,N,1
-2026020465,20262027,regular,2026-12-05,2026-12-05T18:00:00Z,live,nhl-fla,nhl-mtl,FLA,MTL,,,Centre Bell,,N,1
-2026020466,20262027,regular,2026-12-05,2026-12-05T19:00:00Z,scheduled,nhl-cbj,nhl-nsh,CBJ,NSH,,,Bridgestone Arena,,N,1
-2026020467,20262027,regular,2026-12-05,2026-12-05T20:00:00Z,scheduled,nhl-njd,nhl-pit,NJD,PIT,,,PPG Paints Arena,,N,1
-2026020468,20262027,regular,2026-12-05,2026-12-05T20:30:00Z,scheduled,nhl-wsh,nhl-cgy,WSH,CGY,,,Scotiabank Saddledome,,N,1
-2026020469,20262027,regular,2026-12-05,2026-12-06T00:00:00Z,scheduled,nhl-tbl,nhl-ott,TBL,OTT,,,Canadian Tire Centre,,N,1
-2026020470,20262027,regular,2026-12-05,2026-12-06T00:00:00Z,scheduled,nhl-col,nhl-nyr,COL,NYR,,,Madison Square Garden,,N,1
-2026020471,20262027,regular,2026-12-05,2026-12-06T00:00:00Z,scheduled,nhl-tor,nhl-car,TOR,CAR,,,Lenovo Center,,N,1
-2026020472,20262027,regular,2026-12-05,2026-12-06T00:00:00Z,scheduled,nhl-wpg,nhl-vgk,WPG,VGK,,,T-Mobile Arena,,N,1
-2026020473,20262027,regular,2026-12-05,2026-12-06T01:00:00Z,scheduled,nhl-phi,nhl-min,PHI,MIN,,,Grand Casino Arena,,N,1
-2026020474,20262027,regular,2026-12-05,2026-12-06T03:00:00Z,scheduled,nhl-uta,nhl-lak,UTA,LAK,,,Crypto.com Arena,,N,1
-2026020475,20262027,regular,2026-12-05,2026-12-06T03:00:00Z,scheduled,nhl-dal,nhl-van,DAL,VAN,,,Rogers Arena,,N,1
+2026020464,20262027,regular,2026-12-05,2026-12-05T18:00:00Z,final,nhl-det,nhl-bos,DET,BOS,3,6,TD Garden,REG,N,1
+2026020465,20262027,regular,2026-12-05,2026-12-05T18:00:00Z,final,nhl-fla,nhl-mtl,FLA,MTL,2,4,Centre Bell,REG,N,1
+2026020466,20262027,regular,2026-12-05,2026-12-05T19:00:00Z,final,nhl-cbj,nhl-nsh,CBJ,NSH,2,1,Bridgestone Arena,REG,N,1
+2026020467,20262027,regular,2026-12-05,2026-12-05T20:00:00Z,final,nhl-njd,nhl-pit,NJD,PIT,7,4,PPG Paints Arena,REG,N,1
+2026020468,20262027,regular,2026-12-05,2026-12-05T20:30:00Z,final,nhl-wsh,nhl-cgy,WSH,CGY,10,3,Scotiabank Saddledome,REG,N,1
+2026020469,20262027,regular,2026-12-05,2026-12-06T00:00:00Z,final,nhl-tbl,nhl-ott,TBL,OTT,0,4,Canadian Tire Centre,REG,N,1
+2026020470,20262027,regular,2026-12-05,2026-12-06T00:00:00Z,final,nhl-col,nhl-nyr,COL,NYR,4,3,Madison Square Garden,OT,N,1
+2026020471,20262027,regular,2026-12-05,2026-12-06T00:00:00Z,final,nhl-tor,nhl-car,TOR,CAR,3,4,Lenovo Center,OT,N,1
+2026020472,20262027,regular,2026-12-05,2026-12-06T00:00:00Z,final,nhl-wpg,nhl-vgk,WPG,VGK,2,3,T-Mobile Arena,REG,N,1
+2026020473,20262027,regular,2026-12-05,2026-12-06T01:00:00Z,final,nhl-phi,nhl-min,PHI,MIN,1,2,Grand Casino Arena,REG,N,1
+2026020474,20262027,regular,2026-12-05,2026-12-06T03:00:00Z,final,nhl-uta,nhl-lak,UTA,LAK,1,4,Crypto.com Arena,REG,N,1
+2026020475,20262027,regular,2026-12-05,2026-12-06T03:00:00Z,final,nhl-dal,nhl-van,DAL,VAN,5,2,Rogers Arena,REG,N,1
 2026020476,20262027,regular,2026-12-06,2026-12-06T20:00:00Z,scheduled,nhl-sjs,nhl-pit,SJS,PIT,,,PPG Paints Arena,,N,1
 2026020477,20262027,regular,2026-12-06,2026-12-06T22:00:00Z,scheduled,nhl-nsh,nhl-stl,NSH,STL,,,Enterprise Center,,N,1
 2026020478,20262027,regular,2026-12-06,2026-12-07T00:00:00Z,scheduled,nhl-ott,nhl-mtl,OTT,MTL,,,Centre Bell,,N,1

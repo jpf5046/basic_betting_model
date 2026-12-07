@@ -539,13 +539,13 @@ game_id,season,season_type,date,start_time_utc,status,away_team_id,home_team_id,
 2026020473,20262027,regular,2026-12-05,2026-12-06T01:00:00Z,final,nhl-phi,nhl-min,PHI,MIN,1,2,Grand Casino Arena,REG,N,1
 2026020474,20262027,regular,2026-12-05,2026-12-06T03:00:00Z,final,nhl-uta,nhl-lak,UTA,LAK,1,4,Crypto.com Arena,REG,N,1
 2026020475,20262027,regular,2026-12-05,2026-12-06T03:00:00Z,final,nhl-dal,nhl-van,DAL,VAN,5,2,Rogers Arena,REG,N,1
-2026020476,20262027,regular,2026-12-06,2026-12-06T20:00:00Z,scheduled,nhl-sjs,nhl-pit,SJS,PIT,,,PPG Paints Arena,,N,1
-2026020477,20262027,regular,2026-12-06,2026-12-06T22:00:00Z,scheduled,nhl-nsh,nhl-stl,NSH,STL,,,Enterprise Center,,N,1
-2026020478,20262027,regular,2026-12-06,2026-12-07T00:00:00Z,scheduled,nhl-ott,nhl-mtl,OTT,MTL,,,Centre Bell,,N,1
-2026020479,20262027,regular,2026-12-06,2026-12-07T00:00:00Z,scheduled,nhl-edm,nhl-chi,EDM,CHI,,,United Center,,N,1
-2026020480,20262027,regular,2026-12-06,2026-12-07T01:00:00Z,scheduled,nhl-wpg,nhl-ana,WPG,ANA,,,Honda Center,,N,1
-2026020481,20262027,regular,2026-12-06,2026-12-07T01:00:00Z,scheduled,nhl-buf,nhl-sea,BUF,SEA,,,Climate Pledge Arena,,N,1
-2026020482,20262027,regular,2026-12-07,2026-12-07T18:00:00Z,scheduled,nhl-col,nhl-nyi,COL,NYI,,,UBS Arena,,N,1
+2026020476,20262027,regular,2026-12-06,2026-12-06T20:00:00Z,final,nhl-sjs,nhl-pit,SJS,PIT,2,3,PPG Paints Arena,OT,N,1
+2026020477,20262027,regular,2026-12-06,2026-12-06T22:00:00Z,final,nhl-nsh,nhl-stl,NSH,STL,4,5,Enterprise Center,OT,N,1
+2026020478,20262027,regular,2026-12-06,2026-12-07T00:00:00Z,final,nhl-ott,nhl-mtl,OTT,MTL,2,1,Centre Bell,REG,N,1
+2026020479,20262027,regular,2026-12-06,2026-12-07T00:00:00Z,final,nhl-edm,nhl-chi,EDM,CHI,4,2,United Center,REG,N,1
+2026020480,20262027,regular,2026-12-06,2026-12-07T01:00:00Z,final,nhl-wpg,nhl-ana,WPG,ANA,3,4,Honda Center,REG,N,1
+2026020481,20262027,regular,2026-12-06,2026-12-07T01:00:00Z,final,nhl-buf,nhl-sea,BUF,SEA,3,5,Climate Pledge Arena,REG,N,1
+2026020482,20262027,regular,2026-12-07,2026-12-07T18:00:00Z,final,nhl-col,nhl-nyi,COL,NYI,2,1,UBS Arena,SO,N,1
 2026020483,20262027,regular,2026-12-07,2026-12-08T00:00:00Z,scheduled,nhl-cbj,nhl-tbl,CBJ,TBL,,,Benchmark International Arena,,N,1
 2026020484,20262027,regular,2026-12-07,2026-12-08T00:00:00Z,scheduled,nhl-njd,nhl-nyr,NJD,NYR,,,Madison Square Garden,,N,1
 2026020485,20262027,regular,2026-12-07,2026-12-08T02:00:00Z,scheduled,nhl-wsh,nhl-van,WSH,VAN,,,Rogers Arena,,N,1

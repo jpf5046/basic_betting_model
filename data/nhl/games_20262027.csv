@@ -559,20 +559,20 @@ game_id,season,season_type,date,start_time_utc,status,away_team_id,home_team_id,
 2026020493,20262027,regular,2026-12-08,2026-12-09T01:00:00Z,final,nhl-nsh,nhl-cgy,NSH,CGY,5,6,Scotiabank Saddledome,REG,N,1
 2026020494,20262027,regular,2026-12-08,2026-12-09T01:00:00Z,final,nhl-edm,nhl-min,EDM,MIN,5,1,Grand Casino Arena,REG,N,1
 2026020495,20262027,regular,2026-12-08,2026-12-09T03:00:00Z,final,nhl-sea,nhl-sjs,SEA,SJS,4,5,SAP Center at San Jose,OT,N,1
-2026020496,20262027,regular,2026-12-09,2026-12-10T00:00:00Z,live,nhl-det,nhl-njd,DET,NJD,,,Prudential Center,,N,1
-2026020497,20262027,regular,2026-12-09,2026-12-10T00:30:00Z,live,nhl-tor,nhl-dal,TOR,DAL,,,American Airlines Center,,N,1
-2026020498,20262027,regular,2026-12-09,2026-12-10T02:30:00Z,scheduled,nhl-sjs,nhl-lak,SJS,LAK,,,Crypto.com Arena,,N,1
-2026020499,20262027,regular,2026-12-10,2026-12-11T00:00:00Z,scheduled,nhl-edm,nhl-buf,EDM,BUF,,,KeyBank Center,,N,1
-2026020500,20262027,regular,2026-12-10,2026-12-11T00:00:00Z,scheduled,nhl-ana,nhl-mtl,ANA,MTL,,,Centre Bell,,N,1
-2026020501,20262027,regular,2026-12-10,2026-12-11T00:00:00Z,scheduled,nhl-vgk,nhl-ott,VGK,OTT,,,Canadian Tire Centre,,N,1
-2026020502,20262027,regular,2026-12-10,2026-12-11T00:00:00Z,scheduled,nhl-bos,nhl-tbl,BOS,TBL,,,Benchmark International Arena,,N,1
-2026020503,20262027,regular,2026-12-10,2026-12-11T00:00:00Z,scheduled,nhl-pit,nhl-fla,PIT,FLA,,,Amerant Bank Arena,,N,1
-2026020504,20262027,regular,2026-12-10,2026-12-11T00:00:00Z,scheduled,nhl-cgy,nhl-nyi,CGY,NYI,,,UBS Arena,,N,1
-2026020505,20262027,regular,2026-12-10,2026-12-11T00:00:00Z,scheduled,nhl-min,nhl-cbj,MIN,CBJ,,,Nationwide Arena,,N,1
-2026020506,20262027,regular,2026-12-10,2026-12-11T00:00:00Z,scheduled,nhl-chi,nhl-wpg,CHI,WPG,,,Canada Life Centre,,N,1
-2026020507,20262027,regular,2026-12-10,2026-12-11T02:00:00Z,scheduled,nhl-stl,nhl-uta,STL,UTA,,,Delta Center,,N,1
-2026020508,20262027,regular,2026-12-10,2026-12-11T02:00:00Z,scheduled,nhl-nsh,nhl-van,NSH,VAN,,,Rogers Arena,,N,1
-2026020509,20262027,regular,2026-12-10,2026-12-11T02:30:00Z,scheduled,nhl-wsh,nhl-sea,WSH,SEA,,,Climate Pledge Arena,,N,1
+2026020496,20262027,regular,2026-12-09,2026-12-10T00:00:00Z,final,nhl-det,nhl-njd,DET,NJD,1,7,Prudential Center,REG,N,1
+2026020497,20262027,regular,2026-12-09,2026-12-10T00:30:00Z,final,nhl-tor,nhl-dal,TOR,DAL,0,3,American Airlines Center,REG,N,1
+2026020498,20262027,regular,2026-12-09,2026-12-10T02:30:00Z,final,nhl-sjs,nhl-lak,SJS,LAK,3,6,Crypto.com Arena,REG,N,1
+2026020499,20262027,regular,2026-12-10,2026-12-11T00:00:00Z,final,nhl-edm,nhl-buf,EDM,BUF,3,1,KeyBank Center,REG,N,1
+2026020500,20262027,regular,2026-12-10,2026-12-11T00:00:00Z,final,nhl-ana,nhl-mtl,ANA,MTL,4,3,Centre Bell,OT,N,1
+2026020501,20262027,regular,2026-12-10,2026-12-11T00:00:00Z,final,nhl-vgk,nhl-ott,VGK,OTT,2,5,Canadian Tire Centre,REG,N,1
+2026020502,20262027,regular,2026-12-10,2026-12-11T00:00:00Z,final,nhl-bos,nhl-tbl,BOS,TBL,5,1,Benchmark International Arena,REG,N,1
+2026020503,20262027,regular,2026-12-10,2026-12-11T00:00:00Z,final,nhl-pit,nhl-fla,PIT,FLA,0,2,Amerant Bank Arena,REG,N,1
+2026020504,20262027,regular,2026-12-10,2026-12-11T00:00:00Z,final,nhl-cgy,nhl-nyi,CGY,NYI,3,2,UBS Arena,REG,N,1
+2026020505,20262027,regular,2026-12-10,2026-12-11T00:00:00Z,final,nhl-min,nhl-cbj,MIN,CBJ,4,7,Nationwide Arena,REG,N,1
+2026020506,20262027,regular,2026-12-10,2026-12-11T00:00:00Z,final,nhl-chi,nhl-wpg,CHI,WPG,2,5,Canada Life Centre,REG,N,1
+2026020507,20262027,regular,2026-12-10,2026-12-11T02:00:00Z,live,nhl-stl,nhl-uta,STL,UTA,,,Delta Center,,N,1
+2026020508,20262027,regular,2026-12-10,2026-12-11T02:00:00Z,live,nhl-nsh,nhl-van,NSH,VAN,,,Rogers Arena,,N,1
+2026020509,20262027,regular,2026-12-10,2026-12-11T02:30:00Z,live,nhl-wsh,nhl-sea,WSH,SEA,,,Climate Pledge Arena,,N,1
 2026020510,20262027,regular,2026-12-11,2026-12-12T00:00:00Z,scheduled,nhl-nyr,nhl-det,NYR,DET,,,Little Caesars Arena,,N,1
 2026020511,20262027,regular,2026-12-11,2026-12-12T00:00:00Z,scheduled,nhl-cgy,nhl-phi,CGY,PHI,,,Xfinity Mobile Arena,,N,1
 2026020512,20262027,regular,2026-12-11,2026-12-12T00:00:00Z,scheduled,nhl-nyi,nhl-car,NYI,CAR,,,Lenovo Center,,N,1

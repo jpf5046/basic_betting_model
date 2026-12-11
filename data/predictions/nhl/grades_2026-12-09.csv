@@ -1,0 +1,6 @@
+game_id,sport,date,bet_type,selection,confidence,line,game_status,actual_away,actual_home,result,pnl,price_american
+2026020496,NHL,2026-12-09,ML,nhl-njd,STRONG,0.6,final,1,7,WIN,100,
+2026020496,NHL,2026-12-09,TOTAL,OVER,,6.3,final,1,7,WIN,100,
+2026020497,NHL,2026-12-09,ML,nhl-dal,STRONG,0.6,final,0,3,WIN,100,
+2026020498,NHL,2026-12-09,ML,nhl-lak,STRONG,0.6,final,3,6,WIN,100,
+2026020498,NHL,2026-12-09,TOTAL,OVER,,6.3,final,3,6,WIN,100,

@@ -1,0 +1,3 @@
+game_id,sport,date,bet_type,selection,confidence,line
+2026020527,NHL,2026-12-13,ML,nhl-car,STRONG,0.6
+2026020529,NHL,2026-12-13,TOTAL,OVER,,6.3

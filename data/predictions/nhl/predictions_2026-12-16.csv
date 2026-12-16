@@ -1,0 +1,5 @@
+status,ml_lean,total_lean,game_id,sport,date,away_team_id,home_team_id,pred_away,pred_home,disp_away,disp_home,pred_total,pred_spread,win_prob,winner_team_id,pred_confidence,method_details
+ok,TOSS-UP,PASS,2026020547,NHL,2026-12-16,nhl-nyr,nhl-phi,3.0225,2.8236,4,3,5.8461,0.1989,0.53,nhl-nyr,HIGH,
+ok,STRONG,PASS,2026020548,NHL,2026-12-16,nhl-nyi,nhl-col,2.7466,3.3259,3,4,6.0726,-0.5793,0.6,nhl-col,HIGH,
+ok,STRONG,OVER,2026020549,NHL,2026-12-16,nhl-van,nhl-ana,3.133,4.2161,3,4,7.3491,-1.0831,0.68,nhl-ana,HIGH,
+ok,STRONG,OVER,2026020550,NHL,2026-12-16,nhl-sjs,nhl-vgk,2.9273,3.6231,3,4,6.5504,-0.6959,0.62,nhl-vgk,HIGH,

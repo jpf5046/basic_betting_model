@@ -614,14 +614,14 @@ game_id,season,season_type,date,start_time_utc,status,away_team_id,home_team_id,
 2026020548,20262027,regular,2026-12-16,2026-12-17T02:00:00Z,final,nhl-nyi,nhl-col,NYI,COL,3,5,Ball Arena,REG,N,1
 2026020549,20262027,regular,2026-12-16,2026-12-17T02:00:00Z,final,nhl-van,nhl-ana,VAN,ANA,2,4,Honda Center,REG,N,1
 2026020550,20262027,regular,2026-12-16,2026-12-17T03:00:00Z,final,nhl-sjs,nhl-vgk,SJS,VGK,4,3,T-Mobile Arena,SO,N,1
-2026020551,20262027,regular,2026-12-17,2026-12-18T00:00:00Z,scheduled,nhl-stl,nhl-bos,STL,BOS,,,TD Garden,,N,1
-2026020552,20262027,regular,2026-12-17,2026-12-18T00:00:00Z,scheduled,nhl-cgy,nhl-tbl,CGY,TBL,,,Benchmark International Arena,,N,1
-2026020553,20262027,regular,2026-12-17,2026-12-18T00:30:00Z,scheduled,nhl-tor,nhl-njd,TOR,NJD,,,Prudential Center,,N,1
-2026020554,20262027,regular,2026-12-17,2026-12-18T00:00:00Z,scheduled,nhl-lak,nhl-pit,LAK,PIT,,,PPG Paints Arena,,N,1
-2026020555,20262027,regular,2026-12-17,2026-12-18T00:00:00Z,scheduled,nhl-det,nhl-wsh,DET,WSH,,,Capital One Arena,,N,1
-2026020556,20262027,regular,2026-12-17,2026-12-18T00:00:00Z,scheduled,nhl-sea,nhl-cbj,SEA,CBJ,,,Nationwide Arena,,N,1
-2026020557,20262027,regular,2026-12-17,2026-12-18T01:00:00Z,scheduled,nhl-dal,nhl-edm,DAL,EDM,,,Rogers Place,,N,1
-2026020558,20262027,regular,2026-12-17,2026-12-18T02:00:00Z,scheduled,nhl-car,nhl-uta,CAR,UTA,,,Delta Center,,N,1
+2026020551,20262027,regular,2026-12-17,2026-12-18T00:00:00Z,final,nhl-stl,nhl-bos,STL,BOS,5,3,TD Garden,REG,N,1
+2026020552,20262027,regular,2026-12-17,2026-12-18T00:00:00Z,final,nhl-cgy,nhl-tbl,CGY,TBL,3,4,Benchmark International Arena,OT,N,1
+2026020553,20262027,regular,2026-12-17,2026-12-18T00:30:00Z,final,nhl-tor,nhl-njd,TOR,NJD,1,2,Prudential Center,REG,N,1
+2026020554,20262027,regular,2026-12-17,2026-12-18T00:00:00Z,final,nhl-lak,nhl-pit,LAK,PIT,3,2,PPG Paints Arena,OT,N,1
+2026020555,20262027,regular,2026-12-17,2026-12-18T00:00:00Z,final,nhl-det,nhl-wsh,DET,WSH,4,1,Capital One Arena,REG,N,1
+2026020556,20262027,regular,2026-12-17,2026-12-18T00:00:00Z,final,nhl-sea,nhl-cbj,SEA,CBJ,3,4,Nationwide Arena,OT,N,1
+2026020557,20262027,regular,2026-12-17,2026-12-18T01:00:00Z,final,nhl-dal,nhl-edm,DAL,EDM,1,5,Rogers Place,REG,N,1
+2026020558,20262027,regular,2026-12-17,2026-12-18T02:00:00Z,final,nhl-car,nhl-uta,CAR,UTA,0,1,Delta Center,REG,N,1
 2026020559,20262027,regular,2026-12-18,2026-12-19T00:30:00Z,scheduled,nhl-mtl,nhl-buf,MTL,BUF,,,KeyBank Center,,N,1
 2026020560,20262027,regular,2026-12-18,2026-12-18T18:00:00Z,scheduled,nhl-chi,nhl-ott,CHI,OTT,,,PSD Bank Dome,,N,1
 2026020561,20262027,regular,2026-12-18,2026-12-19T00:00:00Z,scheduled,nhl-nsh,nhl-nyr,NSH,NYR,,,Madison Square Garden,,N,1

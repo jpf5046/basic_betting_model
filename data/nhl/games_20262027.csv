@@ -639,16 +639,16 @@ game_id,season,season_type,date,start_time_utc,status,away_team_id,home_team_id,
 2026020573,20262027,regular,2026-12-19,2026-12-20T00:00:00Z,final,nhl-mtl,nhl-min,MTL,MIN,4,3,Grand Casino Arena,OT,N,1
 2026020574,20262027,regular,2026-12-19,2026-12-20T00:00:00Z,final,nhl-dal,nhl-wpg,DAL,WPG,2,4,Canada Life Centre,REG,N,1
 2026020575,20262027,regular,2026-12-19,2026-12-20T03:00:00Z,final,nhl-sjs,nhl-van,SJS,VAN,2,1,Rogers Arena,REG,N,1
-2026020576,20262027,regular,2026-12-20,2026-12-20T18:00:00Z,scheduled,nhl-phi,nhl-bos,PHI,BOS,,,TD Garden,,N,1
-2026020577,20262027,regular,2026-12-20,2026-12-20T13:00:00Z,live,nhl-ott,nhl-chi,OTT,CHI,,,PSD Bank Dome,,N,1
-2026020578,20262027,regular,2026-12-20,2026-12-20T22:00:00Z,scheduled,nhl-tbl,nhl-det,TBL,DET,,,Little Caesars Arena,,N,1
-2026020579,20262027,regular,2026-12-20,2026-12-20T23:00:00Z,scheduled,nhl-lak,nhl-buf,LAK,BUF,,,KeyBank Center,,N,1
-2026020580,20262027,regular,2026-12-20,2026-12-20T22:00:00Z,scheduled,nhl-dal,nhl-wpg,DAL,WPG,,,Canada Life Centre,,N,1
-2026020581,20262027,regular,2026-12-20,2026-12-21T00:00:00Z,scheduled,nhl-nsh,nhl-njd,NSH,NJD,,,Prudential Center,,N,1
-2026020582,20262027,regular,2026-12-20,2026-12-21T00:00:00Z,scheduled,nhl-nyr,nhl-nyi,NYR,NYI,,,UBS Arena,,N,1
-2026020583,20262027,regular,2026-12-20,2026-12-21T00:00:00Z,scheduled,nhl-ana,nhl-edm,ANA,EDM,,,Rogers Place,,N,1
-2026020584,20262027,regular,2026-12-20,2026-12-21T01:00:00Z,scheduled,nhl-sea,nhl-col,SEA,COL,,,Ball Arena,,N,1
-2026020585,20262027,regular,2026-12-21,2026-12-21T19:00:00Z,scheduled,nhl-wsh,nhl-tor,WSH,TOR,,,Scotiabank Arena,,N,1
+2026020576,20262027,regular,2026-12-20,2026-12-20T18:00:00Z,final,nhl-phi,nhl-bos,PHI,BOS,4,1,TD Garden,REG,N,1
+2026020577,20262027,regular,2026-12-20,2026-12-20T13:00:00Z,final,nhl-ott,nhl-chi,OTT,CHI,5,2,PSD Bank Dome,REG,N,1
+2026020578,20262027,regular,2026-12-20,2026-12-20T22:00:00Z,final,nhl-tbl,nhl-det,TBL,DET,1,4,Little Caesars Arena,REG,N,1
+2026020579,20262027,regular,2026-12-20,2026-12-20T23:00:00Z,final,nhl-lak,nhl-buf,LAK,BUF,2,5,KeyBank Center,REG,N,1
+2026020580,20262027,regular,2026-12-20,2026-12-20T22:00:00Z,final,nhl-dal,nhl-wpg,DAL,WPG,5,3,Canada Life Centre,REG,N,1
+2026020581,20262027,regular,2026-12-20,2026-12-21T00:00:00Z,final,nhl-nsh,nhl-njd,NSH,NJD,3,2,Prudential Center,REG,N,1
+2026020582,20262027,regular,2026-12-20,2026-12-21T00:00:00Z,final,nhl-nyr,nhl-nyi,NYR,NYI,3,4,UBS Arena,OT,N,1
+2026020583,20262027,regular,2026-12-20,2026-12-21T00:00:00Z,final,nhl-ana,nhl-edm,ANA,EDM,2,3,Rogers Place,REG,N,1
+2026020584,20262027,regular,2026-12-20,2026-12-21T01:00:00Z,final,nhl-sea,nhl-col,SEA,COL,4,5,Ball Arena,OT,N,1
+2026020585,20262027,regular,2026-12-21,2026-12-21T19:00:00Z,live,nhl-wsh,nhl-tor,WSH,TOR,,,Scotiabank Arena,,N,1
 2026020586,20262027,regular,2026-12-21,2026-12-22T00:00:00Z,scheduled,nhl-stl,nhl-fla,STL,FLA,,,Amerant Bank Arena,,N,1
 2026020587,20262027,regular,2026-12-21,2026-12-22T00:00:00Z,scheduled,nhl-cbj,nhl-phi,CBJ,PHI,,,Xfinity Mobile Arena,,N,1
 2026020588,20262027,regular,2026-12-21,2026-12-22T02:00:00Z,scheduled,nhl-uta,nhl-van,UTA,VAN,,,Rogers Arena,,N,1

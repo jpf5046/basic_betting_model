@@ -648,11 +648,11 @@ game_id,season,season_type,date,start_time_utc,status,away_team_id,home_team_id,
 2026020582,20262027,regular,2026-12-20,2026-12-21T00:00:00Z,final,nhl-nyr,nhl-nyi,NYR,NYI,3,4,UBS Arena,OT,N,1
 2026020583,20262027,regular,2026-12-20,2026-12-21T00:00:00Z,final,nhl-ana,nhl-edm,ANA,EDM,2,3,Rogers Place,REG,N,1
 2026020584,20262027,regular,2026-12-20,2026-12-21T01:00:00Z,final,nhl-sea,nhl-col,SEA,COL,4,5,Ball Arena,OT,N,1
-2026020585,20262027,regular,2026-12-21,2026-12-21T19:00:00Z,live,nhl-wsh,nhl-tor,WSH,TOR,,,Scotiabank Arena,,N,1
-2026020586,20262027,regular,2026-12-21,2026-12-22T00:00:00Z,scheduled,nhl-stl,nhl-fla,STL,FLA,,,Amerant Bank Arena,,N,1
-2026020587,20262027,regular,2026-12-21,2026-12-22T00:00:00Z,scheduled,nhl-cbj,nhl-phi,CBJ,PHI,,,Xfinity Mobile Arena,,N,1
-2026020588,20262027,regular,2026-12-21,2026-12-22T02:00:00Z,scheduled,nhl-uta,nhl-van,UTA,VAN,,,Rogers Arena,,N,1
-2026020589,20262027,regular,2026-12-21,2026-12-22T03:00:00Z,scheduled,nhl-car,nhl-vgk,CAR,VGK,,,T-Mobile Arena,,N,1
+2026020585,20262027,regular,2026-12-21,2026-12-21T19:00:00Z,final,nhl-wsh,nhl-tor,WSH,TOR,3,0,Scotiabank Arena,REG,N,1
+2026020586,20262027,regular,2026-12-21,2026-12-22T00:00:00Z,final,nhl-stl,nhl-fla,STL,FLA,7,5,Amerant Bank Arena,REG,N,1
+2026020587,20262027,regular,2026-12-21,2026-12-22T00:00:00Z,final,nhl-cbj,nhl-phi,CBJ,PHI,4,3,Xfinity Mobile Arena,OT,N,1
+2026020588,20262027,regular,2026-12-21,2026-12-22T02:00:00Z,final,nhl-uta,nhl-van,UTA,VAN,1,5,Rogers Arena,REG,N,1
+2026020589,20262027,regular,2026-12-21,2026-12-22T03:00:00Z,final,nhl-car,nhl-vgk,CAR,VGK,1,4,T-Mobile Arena,REG,N,1
 2026020590,20262027,regular,2026-12-22,2026-12-23T00:00:00Z,scheduled,nhl-stl,nhl-tbl,STL,TBL,,,Benchmark International Arena,,N,1
 2026020591,20262027,regular,2026-12-22,2026-12-23T00:00:00Z,scheduled,nhl-bos,nhl-nyi,BOS,NYI,,,UBS Arena,,N,1
 2026020592,20262027,regular,2026-12-22,2026-12-23T00:00:00Z,scheduled,nhl-njd,nhl-nyr,NJD,NYR,,,Madison Square Garden,,N,1

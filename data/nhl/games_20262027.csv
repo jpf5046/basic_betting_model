@@ -675,14 +675,14 @@ game_id,season,season_type,date,start_time_utc,status,away_team_id,home_team_id,
 2026020609,20262027,regular,2026-12-26,2026-12-27T03:00:00Z,final,nhl-van,nhl-cgy,VAN,CGY,1,2,Scotiabank Saddledome,REG,N,1
 2026020610,20262027,regular,2026-12-26,2026-12-27T03:00:00Z,final,nhl-uta,nhl-lak,UTA,LAK,0,4,Crypto.com Arena,REG,N,1
 2026020611,20262027,regular,2026-12-26,2026-12-27T03:00:00Z,final,nhl-vgk,nhl-sjs,VGK,SJS,3,4,SAP Center at San Jose,SO,N,1
-2026020612,20262027,regular,2026-12-27,2026-12-27T20:00:00Z,scheduled,nhl-phi,nhl-chi,PHI,CHI,,,United Center,,N,1
-2026020613,20262027,regular,2026-12-27,2026-12-27T23:00:00Z,scheduled,nhl-edm,nhl-cbj,EDM,CBJ,,,Nationwide Arena,,N,1
-2026020614,20262027,regular,2026-12-27,2026-12-27T22:00:00Z,scheduled,nhl-nyr,nhl-stl,NYR,STL,,,Enterprise Center,,N,1
-2026020615,20262027,regular,2026-12-27,2026-12-28T00:00:00Z,scheduled,nhl-dal,nhl-mtl,DAL,MTL,,,Centre Bell,,N,1
-2026020616,20262027,regular,2026-12-27,2026-12-28T00:00:00Z,scheduled,nhl-bos,nhl-njd,BOS,NJD,,,Prudential Center,,N,1
-2026020617,20262027,regular,2026-12-27,2026-12-28T00:00:00Z,scheduled,nhl-ott,nhl-nyi,OTT,NYI,,,UBS Arena,,N,1
-2026020618,20262027,regular,2026-12-27,2026-12-28T01:00:00Z,scheduled,nhl-col,nhl-ana,COL,ANA,,,Honda Center,,N,1
-2026020619,20262027,regular,2026-12-28,2026-12-28T19:00:00Z,scheduled,nhl-vgk,nhl-min,VGK,MIN,,,Grand Casino Arena,,N,1
+2026020612,20262027,regular,2026-12-27,2026-12-27T20:00:00Z,final,nhl-phi,nhl-chi,PHI,CHI,1,3,United Center,REG,N,1
+2026020613,20262027,regular,2026-12-27,2026-12-27T23:00:00Z,final,nhl-edm,nhl-cbj,EDM,CBJ,4,3,Nationwide Arena,OT,N,1
+2026020614,20262027,regular,2026-12-27,2026-12-27T22:00:00Z,final,nhl-nyr,nhl-stl,NYR,STL,4,2,Enterprise Center,REG,N,1
+2026020615,20262027,regular,2026-12-27,2026-12-28T00:00:00Z,final,nhl-dal,nhl-mtl,DAL,MTL,2,3,Centre Bell,OT,N,1
+2026020616,20262027,regular,2026-12-27,2026-12-28T00:00:00Z,final,nhl-bos,nhl-njd,BOS,NJD,4,1,Prudential Center,REG,N,1
+2026020617,20262027,regular,2026-12-27,2026-12-28T00:00:00Z,final,nhl-ott,nhl-nyi,OTT,NYI,1,2,UBS Arena,REG,N,1
+2026020618,20262027,regular,2026-12-27,2026-12-28T01:00:00Z,final,nhl-col,nhl-ana,COL,ANA,3,4,Honda Center,REG,N,1
+2026020619,20262027,regular,2026-12-28,2026-12-28T19:00:00Z,live,nhl-vgk,nhl-min,VGK,MIN,,,Grand Casino Arena,,N,1
 2026020620,20262027,regular,2026-12-28,2026-12-29T00:00:00Z,scheduled,nhl-det,nhl-buf,DET,BUF,,,KeyBank Center,,N,1
 2026020621,20262027,regular,2026-12-28,2026-12-29T00:00:00Z,scheduled,nhl-nsh,nhl-fla,NSH,FLA,,,Amerant Bank Arena,,N,1
 2026020622,20262027,regular,2026-12-28,2026-12-29T00:00:00Z,scheduled,nhl-edm,nhl-wsh,EDM,WSH,,,Capital One Arena,,N,1

@@ -682,13 +682,13 @@ game_id,season,season_type,date,start_time_utc,status,away_team_id,home_team_id,
 2026020616,20262027,regular,2026-12-27,2026-12-28T00:00:00Z,final,nhl-bos,nhl-njd,BOS,NJD,4,1,Prudential Center,REG,N,1
 2026020617,20262027,regular,2026-12-27,2026-12-28T00:00:00Z,final,nhl-ott,nhl-nyi,OTT,NYI,1,2,UBS Arena,REG,N,1
 2026020618,20262027,regular,2026-12-27,2026-12-28T01:00:00Z,final,nhl-col,nhl-ana,COL,ANA,3,4,Honda Center,REG,N,1
-2026020619,20262027,regular,2026-12-28,2026-12-28T19:00:00Z,live,nhl-vgk,nhl-min,VGK,MIN,,,Grand Casino Arena,,N,1
-2026020620,20262027,regular,2026-12-28,2026-12-29T00:00:00Z,scheduled,nhl-det,nhl-buf,DET,BUF,,,KeyBank Center,,N,1
-2026020621,20262027,regular,2026-12-28,2026-12-29T00:00:00Z,scheduled,nhl-nsh,nhl-fla,NSH,FLA,,,Amerant Bank Arena,,N,1
-2026020622,20262027,regular,2026-12-28,2026-12-29T00:00:00Z,scheduled,nhl-edm,nhl-wsh,EDM,WSH,,,Capital One Arena,,N,1
-2026020623,20262027,regular,2026-12-28,2026-12-29T00:00:00Z,scheduled,nhl-tbl,nhl-car,TBL,CAR,,,Lenovo Center,,N,1
-2026020624,20262027,regular,2026-12-28,2026-12-29T00:00:00Z,scheduled,nhl-sjs,nhl-wpg,SJS,WPG,,,Canada Life Centre,,N,1
-2026020625,20262027,regular,2026-12-28,2026-12-29T02:30:00Z,scheduled,nhl-lak,nhl-van,LAK,VAN,,,Rogers Arena,,N,1
+2026020619,20262027,regular,2026-12-28,2026-12-28T19:00:00Z,final,nhl-vgk,nhl-min,VGK,MIN,3,4,Grand Casino Arena,OT,N,1
+2026020620,20262027,regular,2026-12-28,2026-12-29T00:00:00Z,final,nhl-det,nhl-buf,DET,BUF,6,2,KeyBank Center,REG,N,1
+2026020621,20262027,regular,2026-12-28,2026-12-29T00:00:00Z,final,nhl-nsh,nhl-fla,NSH,FLA,2,3,Amerant Bank Arena,OT,N,1
+2026020622,20262027,regular,2026-12-28,2026-12-29T00:00:00Z,final,nhl-edm,nhl-wsh,EDM,WSH,2,4,Capital One Arena,REG,N,1
+2026020623,20262027,regular,2026-12-28,2026-12-29T00:00:00Z,final,nhl-tbl,nhl-car,TBL,CAR,2,6,Lenovo Center,REG,N,1
+2026020624,20262027,regular,2026-12-28,2026-12-29T00:00:00Z,final,nhl-sjs,nhl-wpg,SJS,WPG,5,0,Canada Life Centre,REG,N,1
+2026020625,20262027,regular,2026-12-28,2026-12-29T02:30:00Z,final,nhl-lak,nhl-van,LAK,VAN,3,2,Rogers Arena,REG,N,1
 2026020626,20262027,regular,2026-12-29,2026-12-30T00:00:00Z,scheduled,nhl-cbj,nhl-mtl,CBJ,MTL,,,Centre Bell,,N,1
 2026020627,20262027,regular,2026-12-29,2026-12-30T00:00:00Z,scheduled,nhl-dal,nhl-ott,DAL,OTT,,,Canadian Tire Centre,,N,1
 2026020628,20262027,regular,2026-12-29,2026-12-30T00:00:00Z,scheduled,nhl-nsh,nhl-tbl,NSH,TBL,,,Benchmark International Arena,,N,1

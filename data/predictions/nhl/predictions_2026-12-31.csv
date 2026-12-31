@@ -1,0 +1,9 @@
+status,ml_lean,total_lean,game_id,sport,date,away_team_id,home_team_id,pred_away,pred_home,disp_away,disp_home,pred_total,pred_spread,win_prob,winner_team_id,pred_confidence,method_details
+ok,STRONG,PASS,2026020642,NHL,2026-12-31,nhl-pit,nhl-ott,2.7799,3.5189,3,4,6.2987,-0.739,0.63,nhl-ott,HIGH,
+ok,STRONG,PASS,2026020643,NHL,2026-12-31,nhl-car,nhl-det,3.6918,2.4552,4,2,6.147,1.2366,0.7,nhl-car,MEDIUM,
+ok,TOSS-UP,PASS,2026020644,NHL,2026-12-31,nhl-mtl,nhl-tbl,3.0,2.9498,4,3,5.9498,0.0502,0.51,nhl-mtl,HIGH,
+ok,LEAN,OVER,2026020645,NHL,2026-12-31,nhl-wsh,nhl-cbj,3.6226,3.0857,4,3,6.7083,0.5369,0.59,nhl-wsh,HIGH,
+ok,TOSS-UP,OVER,2026020646,NHL,2026-12-31,nhl-stl,nhl-vgk,3.29,3.3179,3,4,6.608,-0.0279,0.5,nhl-vgk,HIGH,
+ok,LEAN,OVER,2026020647,NHL,2026-12-31,nhl-col,nhl-uta,3.494,3.1222,4,3,6.6161,0.3718,0.56,nhl-col,HIGH,
+ok,LEAN,PASS,2026020648,NHL,2026-12-31,nhl-wpg,nhl-cgy,3.2457,2.9058,4,3,6.1515,0.3399,0.56,nhl-wpg,MEDIUM,
+ok,LEAN,PASS,2026020649,NHL,2026-12-31,nhl-nyr,nhl-dal,2.8121,3.1044,3,4,5.9165,-0.2923,0.55,nhl-dal,MEDIUM,

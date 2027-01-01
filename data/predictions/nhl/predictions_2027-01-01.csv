@@ -1,0 +1,6 @@
+status,ml_lean,total_lean,game_id,sport,date,away_team_id,home_team_id,pred_away,pred_home,disp_away,disp_home,pred_total,pred_spread,win_prob,winner_team_id,pred_confidence,method_details
+ok,TOSS-UP,PASS,2026020650,NHL,2027-01-01,nhl-fla,nhl-nsh,3.1881,2.9716,4,3,6.1597,0.2164,0.54,nhl-fla,HIGH,
+ok,STRONG,OVER,2026020651,NHL,2027-01-01,nhl-bos,nhl-chi,3.6128,2.8415,4,3,6.4543,0.7713,0.63,nhl-bos,HIGH,
+ok,LEAN,OVER,2026020652,NHL,2027-01-01,nhl-njd,nhl-ana,3.6443,3.2383,4,3,6.8827,0.406,0.57,nhl-njd,HIGH,
+ok,TOSS-UP,PASS,2026020653,NHL,2027-01-01,nhl-phi,nhl-sjs,3.1219,3.0621,4,3,6.184,0.0598,0.51,nhl-phi,MEDIUM,
+ok,STRONG,OVER,2026020654,NHL,2027-01-01,nhl-min,nhl-pit,3.5581,2.9353,4,3,6.4934,0.6229,0.61,nhl-min,MEDIUM,
